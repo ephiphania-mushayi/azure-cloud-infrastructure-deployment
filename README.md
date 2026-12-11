@@ -138,3 +138,4 @@ Master of Science in Business Analytics and Artificial
 Intelligence program at The University of Texas at Dallas.
 
 October 2026.
+![Azure Cloud Infrastructure Architecture](azure_architecture.png)
