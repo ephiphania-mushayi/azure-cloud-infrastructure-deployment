@@ -140,3 +140,19 @@ Intelligence program at The University of Texas at Dallas.
 October 2026.
 ![Azure Cloud Infrastructure Architecture](Azure%20Cloud%20Infrastructure%20Architecture.png)
 
+## Deployment Evidence
+
+### Windows Server – IIS Web Server
+
+Successfully deployed and configured an IIS web server
+on an Azure Windows virtual machine.
+
+![IIS Web Server](iis_web_server.png)
+
+### Ubuntu Linux – Apache2 Web Server
+
+Successfully deployed an Apache2 web server on Ubuntu
+and verified access through private network connectivity.
+
+![Apache Web Server](apache_web_server.png)
+
