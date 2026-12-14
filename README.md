@@ -156,3 +156,26 @@ and verified access through private network connectivity.
 
 ![Apache Web Server](apache_web_server.png)
 
+## Deployment Automation
+
+This project includes example automation scripts for
+Windows and Linux web server deployment.
+
+| Script | Purpose |
+|---|---|
+| [PowerShell Script](scripts/install-iis.ps1) | IIS installation, configuration and HTTP testing |
+| [Bash Script](scripts/install-apache.sh) | Apache2 installation, service configuration and HTTP testing |
+
+### Automation Skills Demonstrated
+
+- PowerShell scripting
+- Bash scripting
+- Automated web server installation
+- Service configuration and verification
+- HTTP connectivity testing
+- Cross-platform infrastructure administration
+
+These scripts are reconstructed examples based on the
+original academic deployment and have not been
+independently tested.
+
